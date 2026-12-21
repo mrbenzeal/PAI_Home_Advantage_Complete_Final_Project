@@ -1,0 +1,9 @@
+# AI use record
+
+- I, Obinna Ani, selected the question (whether home teams win more often with fans), requested openfootball data, supplied the Stanford starter bundle and requested both PDF and React website.
+- ChatGPT selected the 2019/20 Bundesliga case, a directional working hypothesis (higher home win probability with fans; no prior was elicited), a two-parameter Bernoulli model and a one-parameter baseline.
+- ChatGPT chose the outcome-independent matchday split (multiples of 3 held out), transcribed real full-time scores from openfootball, derived attendance from the DFL report, calculated results, wrote the analysis script, React app and PDF.
+- The split rule was fixed before full transcription and fitting. Published scores were visible during retrieval, so this is a computational holdout, not a claim that I or AI was literally blind to the test outcomes. Test rows were excluded from fitting and the fixed model was evaluated once; later app interactions do not refit the reported test model.
+- ChatGPT interpreted the results and limitations; I independently review the analysis, agreed with ChatGPT, added my own name, and recorded my actual contributions before submission. No review from me or prior belief is claimed.
+- The supplied bundle was the accessible project specification. Direct raw-data download and standard npm installation were not available in this environment; the scores were transcribed from the accessible published result page.
+- Validation: Stanford's bundled local checker passed (3 files, about 11 KB code and 21 KB data). A Chromium smoke test using locally available React 16 and TypeScript-transpiled source passed initial render, dataset selection, keyboard slider, reset and mobile rendering. The specified React 18/Vite install was ran here; the official upload preview remains to be verified. The Home Advantage Writeup PDF was rendered and visually checked at exactly two pages.
